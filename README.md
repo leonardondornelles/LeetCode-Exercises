@@ -1,6 +1,6 @@
 # LeetCode Exercises
 
-Minhas soluções de exercícios do [LeetCode](https://leetcode.com/problemset/), em Java.
+Minhas soluções de exercícios do [LeetCode](https://leetcode.com/problemset/), em Java e, aos poucos, em Python.
 
 ## Resolvidos
 
@@ -26,24 +26,35 @@ Minhas soluções de exercícios do [LeetCode](https://leetcode.com/problemset/)
 ```text
 algorithms/<Problema>/
   README.md           resumo, ideia e complexidade
-  solution.java       código como enviado ao LeetCode
-  SolutionTest.java   casos de teste
-tests/Check.java      comparação usada pelos testes
-run-tests.ps1         compila e roda os testes
+  solution.java       solução em Java, como enviada ao LeetCode
+  SolutionTest.java   testes em Java
+  solution.py         solução em Python (opcional)
+  solution_test.py    testes em Python
+tests/                código de apoio dos testes
+run-tests.ps1         roda os testes das duas linguagens
 ```
 
 ## Testes
 
-Precisa de um JDK 9 ou mais novo (só o JRE não basta). Todos os exercícios:
+Todas as soluções que existirem:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\run-tests.ps1
 ```
 
-Só um:
+Só um exercício, ou só uma linguagem:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\run-tests.ps1 Two-Sum
+powershell -ExecutionPolicy Bypass -File .\run-tests.ps1 Two-Sum -Language python
 ```
 
-O script acrescenta `import java.util.*;` a uma cópia temporária da solução, porque o LeetCode já faz esse import sozinho.
+Os testes em Python também rodam direto, em qualquer sistema:
+
+```powershell
+python algorithms/Two-Sum/solution_test.py
+```
+
+- **Java:** precisa de um JDK 9 ou mais novo (só o JRE não basta).
+- **Python:** precisa do Python 3, sem instalar pacotes.
+
+Os testes já incluem os imports que o LeetCode faz sozinho, como `java.util.*` e `typing.List`. Assim dá para colar o código do site sem mudar nada.
