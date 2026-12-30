@@ -12,6 +12,7 @@ Minhas soluções de exercícios do [LeetCode](https://leetcode.com/problemset/)
 | 20 | [Valid Parentheses](algorithms/Valid-Parentheses/) | Easy | Pilha | O(n) | O(n) |
 | 35 | [Search Insert Position](algorithms/Search-Insert-Position/) | Easy | Busca binária | O(log n) | O(1) |
 | 217 | [Contains Duplicate](algorithms/Contains-Duplicate/) | Easy | Hash set | O(n) | O(n) |
+| 242 | [Valid Anagram](algorithms/Valid-Anagram/) | Easy | Ordenação | O(n log n) | O(n) |
 
 ## Próximos
 
