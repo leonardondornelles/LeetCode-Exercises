@@ -14,7 +14,7 @@ if ($Language -ne 'python') {
 }
 if ($Language -ne 'java') {
     $pythonFolders = @($folders | Where-Object {
-        (Test-Path "$($_.FullName)\solution.py") -and (Test-Path "$($_.FullName)\solution_test.py") })
+        (Get-Item "$($_.FullName)\solution.py" -ErrorAction SilentlyContinue).Length -gt 0 -and (Test-Path "$($_.FullName)\solution_test.py") })
 }
 if ($javaFolders.Count + $pythonFolders.Count -eq 0) {
     Write-Host "Nenhuma solucao com teste encontrada para '$Name' ($Language)." -ForegroundColor Red

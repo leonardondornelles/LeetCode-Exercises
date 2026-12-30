@@ -10,9 +10,13 @@ class SolutionTest {
         Check.finish();
     }
 
-    // O enunciado aceita os indices em qualquer ordem, entao ordena antes de comparar.
     private static void test(String name, int[] nums, int target, int a, int b) {
-        int[] actual = new Solution().twoSum(nums, target);
+        check(name + " [forca bruta]", new Solution().twoSumBruteForce(nums, target), a, b);
+        check(name + " [otimizado]", new Solution().twoSumOptimized(nums, target), a, b);
+    }
+
+    // O enunciado aceita os indices em qualquer ordem, entao ordena antes de comparar.
+    private static void check(String name, int[] actual, int a, int b) {
         if (actual != null) Arrays.sort(actual);
         Check.equal(name, Arrays.toString(new int[] {a, b}), Arrays.toString(actual));
     }

@@ -6,7 +6,7 @@ class Solution:
         x = str(x)
         reversed_x = x[::-1]
 
-        return x != reversed_x
+        return x == reversed_x
         
 #   Time Complexity = O(n)
 #   Space Complexity = O(n)

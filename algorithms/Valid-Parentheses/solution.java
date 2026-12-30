@@ -1,3 +1,7 @@
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.Map;
+
 class Solution {
     public boolean isValid(String s) {
         Deque<Character> pilha = new ArrayDeque<>();
@@ -11,7 +15,7 @@ class Solution {
             } else if(letra == ')' || letra == '}' || letra == ']'){
                 if(pilha.isEmpty()){ return false; }
                 
-                if(pilha.pop() != pares.get(letra)){
+                if(!pilha.pop().equals(pares.get(letra))){
                     return false;
                 }
             }

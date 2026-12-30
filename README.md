@@ -6,7 +6,7 @@ Minhas soluções de exercícios do [LeetCode](https://leetcode.com/problemset/)
 
 | # | Problema | Dificuldade | Padrão | Tempo | Espaço |
 |---:|---|---|---|---|---|
-| 1 | [Two Sum](algorithms/Two-Sum/) | Easy | Força bruta | O(n²) | O(1) |
+| 1 | [Two Sum](algorithms/Two-Sum/) | Easy | Hash map | O(n) | O(n) |
 | 9 | [Palindrome Number](algorithms/Palindrome-Number/) | Easy | String | O(n) | O(n) |
 | 13 | [Roman to Integer](algorithms/Roman-To-Integer/) | Easy | Hash map | O(n) | O(1) |
 | 20 | [Valid Parentheses](algorithms/Valid-Parentheses/) | Easy | Pilha | O(n) | O(n) |

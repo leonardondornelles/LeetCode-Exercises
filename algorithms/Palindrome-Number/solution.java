@@ -11,7 +11,13 @@ class Solution {
 
         return false;
     }
+    
+    // Time Complexity = O(n)
+    // Space Complexity = O(n)
+
+    // TODO: resolver sem converter para string
+    public boolean isPalindromeOptimized(int x){
+        return true;
+    }
 }
 
-// Time Complexity = O(n)
-// Space Complexity = O(1)

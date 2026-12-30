@@ -1,0 +1,6 @@
+{
+    // Cada exercicio tem a sua classe Solution. O modo completo do Java trata isso
+    // como classe duplicada; este mostra so erros de sintaxe.
+    "java.server.launchMode": "LightWeight",
+    "python.analysis.extraPaths": ["tests"]
+}
