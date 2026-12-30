@@ -3,3 +3,6 @@ class Solution:
         this_set = set(nums)
         
         return len(nums) > len(this_set)
+
+# Time Complexity = O(n)
+# Space Complexity = O(n)
